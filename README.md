@@ -1,6 +1,7 @@
 # App Multiplataforma com Geolocalização em KMP
 
 Este projeto é um aplicativo funcional para Android e iOS desenvolvido com **Kotlin Multiplatform (KMP)** e **Compose Multiplatform**. O objetivo principal é demonstrar o compartilhamento de lógica de negócio e a integração de APIs nativas de geolocalização.
+
 Alunos: Milene Emmel Rovedder e Daniel Henrique da Silva
 
 ## Funcionalidades
